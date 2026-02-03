@@ -1,3 +1,12 @@
+# 🔐 UserSphere – Auth & Dashboard System
+![Next.js](https://img.shields.io/badge/Next.js-14-black)
+![React](https://img.shields.io/badge/React-18-blue)
+![TypeScript](https://img.shields.io/badge/TypeScript-blue)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-CSS-green)
+![Node.js](https://img.shields.io/badge/Node.js-Express-green)
+![MongoDB](https://img.shields.io/badge/MongoDB-Database-brightgreen)
+![Auth](https://img.shields.io/badge/Auth-JWT-orange)
+
 # Auth + Dashboard — Frontend Developer Intern Assignment
 
 A full-stack web app with **React/Next.js** frontend and **Node.js/Express** backend: auth (signup/login), JWT-protected dashboard, user profile, and tasks CRUD with search/filter.
@@ -67,6 +76,73 @@ auth-dashboard-app/
    - Open http://localhost:3000.
 
 ---
+## 🌐 Application Preview (Local)
+
+After running the project locally, open the app in your browser:
+
+🔗 **http://localhost:3000/**
+
+This is the main entry point where users can explore the landing page and start the authentication flow.
+
+---
+
+## 🎥 Application Walkthrough (Screenshots)
+
+Below is a step-by-step visual walkthrough of the application, covering the complete user journey from landing page to dashboard and task management.
+
+---
+
+### 🏠 Landing Page
+
+The landing page introduces the application with a clean SaaS-style UI and clear call-to-action buttons for **Sign Up** and **Login**.
+
+![Landing Page](./Landingpage1.png)
+
+---
+
+### 📝 Sign Up Page
+
+New users can create an account by providing their basic details.  
+Form validation and secure password handling are implemented.
+
+![Sign Up Page](./signinn.png)
+
+---
+
+### 🔐 Login Page
+
+Existing users can log in using their registered email and password.  
+On successful authentication, the user is redirected to the dashboard.
+
+![Login Page](./LogIn%20(2).png)
+
+---
+
+### 📊 Dashboard & Task Management
+
+After login, users land on the **Dashboard**, where they can:
+- View their personalized dashboard
+- Create new tasks
+- View existing tasks
+- Manage task status
+
+This page is protected using JWT-based authentication.
+
+![Dashboard and Task Management](./Dashboard%20and%20task%20adding.png)
+
+---
+
+## 🔄 Complete User Flow
+
+1. User opens **http://localhost:3000/**
+2. Views the landing page
+3. Signs up or logs in
+4. Gets redirected to the protected dashboard
+5. Manages tasks securely
+6. Logs out safely
+
+This ensures a smooth and realistic end-to-end application flow.
+
 
 ## Setup (reference)
 
