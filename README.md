@@ -239,12 +239,3 @@ See **Postman collection** (`backend/postman_collection.json`) or **OpenAPI** (`
 5. Open http://localhost:3000, log in (or sign up), use Dashboard and Tasks.
 
 ---
-
-## Scaling this for production (short note)
-
-- **Deployment:** Run backend and frontend on separate services (e.g. backend on a Node host or serverless, frontend on Vercel/Netlify). Use env-based config and secrets (no `.env` in repo).
-- **CORS:** Restrict `FRONTEND_ORIGIN` to the real frontend domain(s). Avoid `*` in production.
-- **DB:** Use a managed MongoDB (e.g. Atlas) with indexes (e.g. on `userId` + `createdAt` / `status` for tasks). Enable backups and monitoring.
-- **Caching:** Add Redis (or similar) for session/rate-limit or hot read paths if needed.
-- **Security:** Keep JWT secret strong and rotated; consider refresh tokens and short-lived access tokens. Add rate limiting and request validation on all public endpoints.
-- **Observability:** Centralized logging and error tracking (e.g. structured logs, Sentry) and health checks for API and DB.
